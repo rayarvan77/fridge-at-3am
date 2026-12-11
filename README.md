@@ -8,13 +8,13 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-nenkmaulana98-ops-one-
 
 ## The image
 
-One frame, one joke you get in two seconds: the leftovers are holding a meeting.
+One frame, one joke you get in two seconds: the cake has been caught.
 
-- **The cake slice** stands on a matchbox podium at the middle of the table, spoon raised like a gavel, mid-speech — cherry on top, pink frosting, mouth open.
-- **The leftovers tub** listens from the left, lid ajar, arms on the table.
-- **The milk carton** stands guard by the door on the right, worried face, flashlight beam pointing at the door crack.
-- **The egg** dozes at the table in a blue nightcap; **the pickle jar** sits wide awake beside it.
-- **The clock** on the back wall reads 3:00, the bulb glows warm overhead, and the bottles on the shelf below sleep through the whole thing.
+- **The cake slice** stands on a matchbox on the middle shelf, arms thrown up in surrender, a bite already taken out of it and crumbs on the plate below — frozen mid-party, cherry on top, pink frosting, guilty round mouth.
+- **The milk carton** stands guard by the door on the right, brows down, holding the cake in its flashlight beam.
+- **The leftovers tub** watches from the left, lid ajar, arms on the table.
+- **The egg** dozes at the plate in a blue nightcap; **the pickle jar** sits wide awake beside it.
+- **The clock** on the back wall reads 3:00, the fridge bulb throws a pale cone over the scene, and the bottles on the shelf below sleep through the whole arrest.
 
 No text, no labels, no collage — the food tells the story itself, and the joke lands at thumbnail size.
 
